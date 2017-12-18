@@ -1,4 +1,4 @@
-**1.12.2 - 0.2.4.0** *(2 Dec. '17)*
+**1.12.2 - 0.2.4.0** *(Dec. 2 '17)*
 * Added blacklist config option for farmer drops.
 * Added config option for farmers to disable/enable seed drops being affected by farmer upgrades.
 * Added forge update checker info. Keep that flashing icon on the "mods" button in mind. I may add an in-game notifcation to the mod later.
@@ -8,5 +8,5 @@
 * Fixed energy configs not being in the config, despite being coded in. Whoooops.
 * Fixed ore dictionary entries for certain blocks not registering.
 
-**1.12.2 - 0.2.3.2** *(26 Nov. '17)*  
+**1.12.2 - 0.2.3.2** *(Nov. 26 '17)*  
 * Initial public release
