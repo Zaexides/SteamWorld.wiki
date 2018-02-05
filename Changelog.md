@@ -1,3 +1,8 @@
+**1.12.2 - 0.2.4.1** *(Feb. 5, 2018)*
+* Very late happy new year! I'm still alive!
+* Fixed an issue where the Steam Furnace, Grinder and Lumber could "overcook", "overgrind" and... "Overlumber"(?) respectively.
+* 0.3.0 is in the works and nearly done, after that 0.2.X support will be dropped and work on 0.3.1 will start for optimizations and possibly some other stuff.
+
 **1.12.2 - 0.2.4.0** *(Dec. 2, 2017)*
 * Added blacklist config option for farmer drops.
 * Added config option for farmers to disable/enable seed drops being affected by farmer upgrades.
