@@ -1,5 +1,3 @@
-**SteamWorld adds a couple of new metals to the world.**
-
 ### Tier 1: Steaite
 Steaite is a strong, dense metal found plenty underground. It is the core material for any Tier 1 machine. Even though it is easily found underground, beware that you try not to mine it with any tool weaker than a diamond one.  
 Steaite can be grinded into dust, which can then be melted into ingots. Or the ore can be melted into ingots directly. Once in the form of an ingot, it can be crafted into blocks or nuggets, or into one of the various SteamWorld machines.  
