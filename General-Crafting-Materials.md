@@ -7,7 +7,7 @@ Both the Steaite and Ancite ingots are used in Tier 1 and 2 crafting recipes res
 Endritch Shards are the core material for Tier 3 crafting recipes. They are made via the second tier's Steam Assembler using two Ender Pearls, two Chorus Fruits and two Ancite Nuggets. By combining four shards you can craft an Endritch Block, of which two can be used together with an Ender Eye and any Tier 2 machine to create a Tier 3 machine.
 
 ### Machine Base
-![Machine Base](https://github.com/Zaexides/SteamWorld/blob/0.3.X.X/main/resources/assets/steamworld/textures/blocks/machines/machine_rock.png)
+![Machine Base](https://github.com/Zaexides/SteamWorld/blob/0.3.X.X/main/resources/assets/steamworld/textures/blocks/machines/machine_rock.png)  
 The Machine Base is the core of any Tier 1 machine, and functions solely as the "casing" of a machine. It may look like a block, but it is not.
 
 ### Steaite Crystal
