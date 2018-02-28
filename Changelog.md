@@ -1,3 +1,16 @@
+**1.12.2 - 0.3.0.2** *(Feb. 28, 2018)*
+* Added Teleporter Machine
+* Added Launcher Trap Machine
+* Added Treasure Boxes (Found by fishing & exploring)
+* Added Ancite Big Bricks Block
+* Added Preservation Liquid & Rock
+* Added Tinkers' Construct integration. You can now smelt Ancite & Steaite in the TC Smeltery.
+* Massively changed the structure gen. You now have small underground crypts rather than massive empty cubes and overworld altars.
+* Changed & added some grinder recipes (From 5 Coal/Redstone from ore to 3, Lapis and Quartz ores also grind down into 3 of their respective counterparts).
+* Changed the way the Fluid Controller gathers and distributes liquids entirely. Should be a lot faster.
+* Changed JEI integration. Grinder recipes now show what recipes are affected by tiers and Assembler recipes now show the duration.
+* Removed a couple of logs that were used for debugging.
+
 **1.12.2 - 0.2.4.1** *(Feb. 5, 2018)*
 * Very late happy new year! I'm still alive!
 * Fixed an issue where the Steam Furnace, Grinder and Lumber could "overcook", "overgrind" and... "Overlumber"(?) respectively.
