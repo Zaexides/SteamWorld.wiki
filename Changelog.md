@@ -1,3 +1,9 @@
+**1.12.2 - 0.3.0.3** *(Mar. 2, 2018)*
+* Changed some stuff in the mod info menu for SteamWorld (under the Mods button).
+* Fixed Endritch Blocks turning into 9 shard instead of 4
+* Fixed Teleporter GUI not updating the fluid amount correctly
+* Fixed not throwing a forge error when the mod is being run on the wrong Minecraft version
+
 **1.12.2 - 0.3.0.2** *(Feb. 28, 2018)*
 * Added Teleporter Machine
 * Added Launcher Trap Machine
