@@ -1,3 +1,7 @@
+**1.12.2 - 0.3.0.4** *(Apr. 7, 2018)*
+* Fixed Steaite Crystal not being affected by Unbreaking enchantment. (Was never intended to be enchantable, but I guess Minecraft had other ideas.)
+* Added a mod blacklist for the farmer in the config file. Write down any mods in there, and the farmer will ignore those mods' crops.
+
 **1.12.2 - 0.3.0.3** *(Mar. 2, 2018)*
 * Changed some stuff in the mod info menu for SteamWorld (under the Mods button).
 * Fixed Endritch Blocks turning into 9 shard instead of 4
