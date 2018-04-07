@@ -1,3 +1,6 @@
+**1.12.2 - 0.3.0.4a** *(Apr. 7, 2018)*
+* Emergency fix: Fixed a crash that'd occur if you'd connect a messy pipe network to a fluid controller.
+
 **1.12.2 - 0.3.0.4** *(Apr. 7, 2018)*
 * Fixed Steaite Crystal not being affected by Unbreaking enchantment. (Was never intended to be enchantable, but I guess Minecraft had other ideas.)
 * Added a mod blacklist for the farmer in the config file. Write down any mods in there, and the farmer will ignore those mods' crops.
