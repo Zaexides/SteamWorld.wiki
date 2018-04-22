@@ -1,3 +1,8 @@
+**1.12.2 - 0.3.1.0** *(Apr. 22, 2018)*
+* Added SteamWorld Manual MKI, MKII and MKIII - of which the MKI manual can be toggled to spawn in a new player's inventory on spawn in the config.
+* Fixed Side-checking of Pipes and Fluid Controllers
+* Fixed a bug where generators would keep consuming fuel when another mod's steam was stored in the Steam tank
+
 **1.12.2 - 0.3.0.4a** *(Apr. 7, 2018)*
 * Emergency fix: Fixed a crash that'd occur if you'd connect a messy pipe network to a fluid controller.
 
