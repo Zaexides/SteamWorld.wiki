@@ -1,3 +1,8 @@
+**1.12.2 - 0.3.1.1** *(Jun. 17, 2018)*
+* Added a recipe for the Launcher
+* Fixed recipes not using ore dictionary entries where they should
+* Fixed a bug where the Lumberjack does not store harvested items in its inventory
+
 **1.12.2 - 0.3.1.0** *(Apr. 22, 2018)*
 * Added SteamWorld Manual MKI, MKII and MKIII - of which the MKI manual can be toggled to spawn in a new player's inventory on spawn in the config.
 * Fixed Side-checking of Pipes and Fluid Controllers
