@@ -1,3 +1,7 @@
+**1.12.2 - 0.3.1.2** *(Jun. 30, 2018)*
+* Fixed a crash when a "null" fluid is being inserted into a fluid tank of any kind
+* Changed the Nether Steam Generator and Launcher recipes
+
 **1.12.2 - 0.3.1.1** *(Jun. 17, 2018)*
 * Added a recipe for the Launcher
 * Fixed recipes not using ore dictionary entries where they should
