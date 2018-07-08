@@ -9,4 +9,5 @@ Ancite is the core material for Tier 2 machines, which include, upgrades from Ti
 
 ### Tier 3: Endritch
 Unlike the former two tiers, Endritch needs to be assembled into its crystal shape. The creation of Endritch requires materials not found within the Overworld or the Nether, but instead requires materials from The End and its inhabitants.  
-The Endritch Tier machines include mostly upgrades from the former Tiers, as well as the Nether Steam Generator Accelerator. This machine increases the speed of nearby Nether Steam Generator without the need of any steam, but at a different cost.
+The Endritch Tier machines include mostly upgrades from the former Tiers, as well as the Nether Steam Generator Accelerator. This machine increases the speed of nearby Nether Steam Generator without the need of any steam, but at a different cost.  
+Additionally you may craft a teleporter, which allows you to quickly travel from and to other teleporters spread across the multiverse.
