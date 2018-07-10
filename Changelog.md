@@ -1,3 +1,11 @@
+**1.12.2 - 0.3.1.3** *(Jul. 10, 2018)*
+* Fixed Electric Steam Generator using up energy while not generating steam.
+* Fixed Shift-Clicking items from/to machines not working properly.
+* Changed the way the Lumber works. Logs are no longer affected by the Lumber's tier, placed leaves will not be harvested anymore and harvesting leaves may yield sticks.
+* A lot of code has been cleaned up.
+* Pipe Rendering's overrides now returns a value that isn't null. (Should hopefully solve rendering issues, if any)
+* Added something special for soon™.
+
 **1.12.2 - 0.3.1.2** *(Jun. 30, 2018)*
 * Fixed a crash when a "null" fluid is being inserted into a fluid tank of any kind
 * Changed the Nether Steam Generator and Launcher recipes
