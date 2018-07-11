@@ -1,3 +1,6 @@
+**1.12.2 - 0.3.1.3a** *(Jul. 11, 2018)*
+* Fixed a rendering crash that'd occur on newer forge versions.
+
 **1.12.2 - 0.3.1.3** *(Jul. 10, 2018)*
 * Fixed Electric Steam Generator using up energy while not generating steam.
 * Fixed Shift-Clicking items from/to machines not working properly.
