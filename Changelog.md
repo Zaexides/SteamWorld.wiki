@@ -1,3 +1,21 @@
+**1.12.2 - 0.4.0.0** *(TBA)*
+* Added Galite and Territe ores.
+* Added Galite tools.
+* Added Galite Jet Orb.
+* Added Essen Alloy (Tier 4 material).
+* Added the Sky of Old - A custom dimension for post Tier 3 materials, emphasizing the need for exploration in order to achieve progression.
+* Added Tier 4 machines and upgrades.
+* Added the Ender Miner and Ender Pump machines, which will generate ores and fluids respectively (check the config for customization).
+* Added several mobs for the Sky of Old dimension.
+* Added more Tinkers' Construct integration. You can now craft Preservation Rock, Steaite, Ancite, Galite and Essen tools.
+* Added an Altar block for future use as well as a decorative variant.
+* Added the Ancite Golem, which will spawn in Ancite Crypts.
+* Changed Teleporter logic to include the creation of Sky of Old portals.
+* Changed Preservation Rock to be able to be mined with a stone pickaxe.
+* Changed the ingots, ores and blocks to share the same ID with different metadata instead of being different blocks and items entirely. "Legacy" items and blocks will be replaced automatically when placed in the world or in a player's inventory.
+* Changed the creative tab. Split it up into three different sections.
+* Changed the frequency at which Ancite Crypts spawn.
+
 **1.12.2 - 0.3.1.3a** *(Jul. 11, 2018)*
 * Fixed a rendering crash that'd occur on newer forge versions.
 
