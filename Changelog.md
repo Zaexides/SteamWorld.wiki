@@ -10,11 +10,13 @@
 * Added more Tinkers' Construct integration. You can now craft Preservation Rock, Steaite, Ancite, Galite and Essen tools.
 * Added an Altar block for future use as well as a decorative variant.
 * Added the Ancite Golem, which will spawn in Ancite Crypts.
+* Added a config option for the default "dust" output on tier 1 when grinding ores. (Used to be 2, now defaults to 1. Yes, this includes a nerf. Ore doubling won't take place until Tier 2, unless you change this config number to 2 or higher.)
 * Changed Teleporter logic to include the creation of Sky of Old portals.
 * Changed Preservation Rock to be able to be mined with a stone pickaxe.
 * Changed the ingots, ores and blocks to share the same ID with different metadata instead of being different blocks and items entirely. "Legacy" items and blocks will be replaced automatically when placed in the world or in a player's inventory.
 * Changed the creative tab. Split it up into three different sections.
 * Changed the frequency at which Ancite Crypts spawn.
+* Fixed a bug where the Grinder would register (partially) "empty" recipes from the ore dictionary.
 
 **1.12.2 - 0.3.1.3a** *(Jul. 11, 2018)*
 * Fixed a rendering crash that'd occur on newer forge versions.
