@@ -1,4 +1,4 @@
-**1.12.2 - 0.4.0.0** *(TBA)*
+**1.12.2 - 0.4.0.0** *(Sept. 15, 2018)*
 * Added Galite and Territe ores.
 * Added Galite tools.
 * Added Galite Jet Orb.
