@@ -1,3 +1,7 @@
+**1.12.2 - 0.3.1.4** *(Oct. 18, 2018)*
+* Added sugar cane & cactus compatibility to the farmer
+* Fixed a crash with the MKI Lumberjack
+
 **1.12.2 - 0.4.0.0** *(Sept. 15, 2018)*
 * Added Galite and Territe ores.
 * Added Galite tools.
