@@ -1,3 +1,10 @@
+**1.12.2 - 0.4.0.1** *(Nov. 18, 2018)*
+* Added features & fixes from 0.3.1.4
+* Added Cocoa Bean compatibility to the farmer
+* Changed Sky of Old oregen (increased unique ores)
+* Changed the steam cost and duration of Ender Miners and Ender Pumps
+* Fixed Villanglers being able to run out of trades
+
 **1.12.2 - 0.3.1.4** *(Oct. 18, 2018)*
 * Added sugar cane & cactus compatibility to the farmer
 * Fixed a crash with the MKI Lumberjack
