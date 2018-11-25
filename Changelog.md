@@ -1,3 +1,7 @@
+**1.12.2 - 0.4.0.2** *(Nov. 25, 2018)*
+* Improved OreDic recipe entry check for machine recipes.
+* Fixed a related crash with the miner.
+
 **1.12.2 - 0.4.0.1** *(Nov. 18, 2018)*
 * Added features & fixes from 0.3.1.4
 * Added Cocoa Bean compatibility to the farmer
